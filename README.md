@@ -39,3 +39,11 @@ Google Chrome
 
 Browser extensions can access user data such as browsing history and website content.  
 It is important to regularly review installed extensions and remove unnecessary ones to maintain browser security and performance.
+
+## Screenshots
+
+### Before Removing Extension
+![Before](BEFORE.png)
+
+### After Removing Extension
+![After](AFTER.png)
